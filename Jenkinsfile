@@ -8,11 +8,11 @@ pipeline {
     }
 
     environment {
-        AWS_ACCOUNT_ID = '887074880802'
-        AWS_REGION = 'eu-north-1'
-        ECR_REPOSITORY = 'secure-login-portal'
-        ECR_REGISTRY = '887074880802.dkr.ecr.eu-north-1.amazonaws.com'
-        ECR_IMAGE = '887074880802.dkr.ecr.eu-north-1.amazonaws.com/secure-login-portal'
+    AWS_ACCOUNT_ID = '887074880802'
+    AWS_REGION = 'ap-south-1'
+    ECR_REPOSITORY = 'secure-login-mumbai'
+    ECR_REGISTRY = '887074880802.dkr.ecr.ap-south-1.amazonaws.com'
+    ECR_IMAGE = '887074880802.dkr.ecr.ap-south-1.amazonaws.com/secure-login-mumbai'
         PROJECT_DIR = '/home/ubuntu/secure-login-portal'
         COMPOSE_PROJECT = 'secure-login-portal'
         APP_URL = 'http://localhost:3000'
